@@ -51,25 +51,15 @@
 
 ##    public void CreateMenuOnUI()
 
-メニュー一覧ボタン群の生成（表示）
+メニュー一覧ボタン群の描画
 
 ##    public void DestroyMenuOffUI()
-    {
-        GameObject [] go = MonoBehaviour.FindObjectsOfType<GameObject>();
-        for(int i=0; i<go.Length; i++)
-        {
-            if(go[i].name == "ButtonMenuOn(Clone)")
-            {
-                Destroy(go[i]);
-            }
-        }
 
-    }
+通常モードの左上ボタン消去
 
 ##    public void CreateMenuOffUI()
-    {
-        CreateMenuOnButton();
-    }
+
+通常モードの左上ボタン描画
 
 ## ボタン表示
 
