@@ -34,3 +34,12 @@
 
 ## Preference texts
 
+public class Preference : MonoBehaviour
+{
+    void Start()
+    {
+        LabelStyle.fontSize = 20;
+        ButtonStyle.fontSize = 20;
+        　　//ここでフォントサイズを決められる
+    }
+}
