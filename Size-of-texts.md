@@ -12,7 +12,21 @@
 
 ## Menu mouse-on texts
 
-
+      public class MenuButton: Menu
+      {
+          public GUIStyle menuHoverStyle;
+          void Start()
+          {
+              menuHoverStyle = new GUIStyle(MyStyle);
+              menuHoverStyle.fontSize = (int)Mathf.Floor(Screen.width / 39); ;// // 横幅のサイズからここを決めるべき。
+          }
+          void OnGUI()
+          {
+              float rectX = menuHoverStyle.CalcSize(new GUIContent(message)).x;
+              float rectY = menuHoverStyle.CalcSize(new GUIContent(message)).y;
+              GUI.Label(new Rect(Input.mousePosition.x, Screen.height - Input.mousePosition.y, rectX, rectY), message, menuHoverStyle);
+          }
+      }
 
 ## Log box texts
 
