@@ -80,6 +80,8 @@
     public void CreateBisectorButton()
     public void CreateTangentL2CButton()
     public void CreateTangentC2CButton()
+    public void CreateTriangleButton()
+    public void CreateQuadrilateralButton()
     public void CreateFixPointButton()
     public void CreateDeletePointButton()
     public void CreateDeleteAllButton()
