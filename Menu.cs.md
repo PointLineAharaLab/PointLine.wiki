@@ -39,6 +39,7 @@
 ##    static void OnHover(Rect r)
 
 ホバーの処理
+ホバー時のテキストは `MenuText` にある。
 
 ##    public void DrawGuideText()
 
